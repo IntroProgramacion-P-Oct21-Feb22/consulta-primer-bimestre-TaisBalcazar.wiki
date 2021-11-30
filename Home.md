@@ -1,3 +1,4 @@
+### Por: Jostin Alvarado y Tais Balcázar
 # Lenguaje de programación Python
 ## Conceptos
 Python es un lenguaje de programación de alto nivel que se utiliza para desarrollar aplicaciones de todo tipo. A diferencia de otros lenguajes como Java o .NET, se trata de un lenguaje interpretado, es decir, que no es necesario compilarlo para ejecutar las aplicaciones escritas en Python, sino que se ejecutan directamente por el ordenador utilizando un programa denominado interpretador, por lo que no es necesario “traducirlo” a lenguaje máquina. 
@@ -73,6 +74,7 @@ print() #lineavacia
 * Cedeño, A. (20 de 02 de 2020). blogueropro. Obtenido de https://blogueropro.com/blog/ventajas-y-desventajas-de-usar-python-en-la-programacion-web
 * Salcedo, L. (18 de 06 de 2018). Pythondiario. Obtenido de https://pythondiario.com/2018/06/9-empresas-de-internet-que-utilizan.html
 * Llamas, L. (13 de 01 de 2016). luisllamas.es. Obtenido de luisllamas.es: https://www.luisllamas.es/primer-programa-python/
+
 
 
 
